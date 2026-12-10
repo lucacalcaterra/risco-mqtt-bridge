@@ -29,7 +29,7 @@
     "config": "^3.2.2",
     "express": "^4.18.2",
     "mqtt": "^4.3.7",
-    "npm": "^10.5.2",
+    "npm": "^12.2.3",
     "winston": "^3.8.2"
   },
   "devDependencies": {
